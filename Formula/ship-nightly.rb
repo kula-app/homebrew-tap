@@ -9,27 +9,27 @@
 class ShipNightly < Formula
   desc "CLI for Shipable app deployment workflows (nightly)"
   homepage "https://github.com/kula-app/ship"
-  version "2026.11.10.172210"
+  version "2026.12.14.015550"
 
   on_macos do
     on_arm do
-      url "https://packages.kula.app/ship/bin/v2026.11.10.172210/ship-darwin-arm64"
-      sha256 "0e51559c49fb2d6c6342aa7d353bf20823e2a0ec3a2ec0d3e9780fa24c5ea5c3"
+      url "https://packages.kula.app/ship/bin/v2026.12.14.015550/ship-darwin-arm64"
+      sha256 "4d1c3bc6f3a945bc9b50b1a67a47571cd4b81e718e38a6c4ca738116277d8d83"
     end
     on_intel do
-      url "https://packages.kula.app/ship/bin/v2026.11.10.172210/ship-darwin-amd64"
-      sha256 "75014ddf5ca40899bac728ddf55aefb730aaa6002a3334e401d8c205e6c287e6"
+      url "https://packages.kula.app/ship/bin/v2026.12.14.015550/ship-darwin-amd64"
+      sha256 "d39abdeab60cd60b7d7cc1aba2c9d5003e950f1b90afc331ac07264036becf59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://packages.kula.app/ship/bin/v2026.11.10.172210/ship-linux-arm64"
-      sha256 "1f2ce4ba2a26c57e7b8057f4e0be03ed8f3479a7e81ecba073a9630d2a0889a5"
+      url "https://packages.kula.app/ship/bin/v2026.12.14.015550/ship-linux-arm64"
+      sha256 "25c5cab6864235efc303def7fd5f67f96f4430e1d846ebd8ebace758ac14a44b"
     end
     on_intel do
-      url "https://packages.kula.app/ship/bin/v2026.11.10.172210/ship-linux-amd64"
-      sha256 "38d259ac02911e6db36a4e888cdae31e117c21c4ba9e1592e0aba1087409cacd"
+      url "https://packages.kula.app/ship/bin/v2026.12.14.015550/ship-linux-amd64"
+      sha256 "a5a7584022a2e3ea9ffdfb1aacca7670207c8229f0660e384683f0214e709cad"
     end
   end
 
